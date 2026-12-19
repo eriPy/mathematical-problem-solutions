@@ -17,7 +17,7 @@ If the result is an integer between 100 and 999, we have found a valid pair.
 Since the search goes from the largest candidate downward, the first match is the answer.
 */
 
-bool main(int x);
+bool is_palindrome(int x);
 
 int main()
 {
