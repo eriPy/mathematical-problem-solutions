@@ -2,6 +2,10 @@
 #include <cmath>
 
 /*
+A Pythagorean triplet is made of three natural numbers a < b < c where
+a² + b² = c² (for example, 3, 4, 5). Only one triplet also satisfies
+a + b + c = 1000. The goal is to find it and multiply its three numbers.
+
 Link: https://projecteuler.net/problem=9
 
 Solution:
